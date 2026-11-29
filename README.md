@@ -39,10 +39,6 @@ Projeto em Python, em desenvolvimento, sobre segurança de redes sem fio e IoT. 
 <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48"/>
 <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" title="VS Code" width="48" height="48"/>
 <img src="https://skillicons.dev/icons?i=figma" alt="Figma" title="Figma" width="48" height="48"/>
-<img src="https://skillicons.dev/icons?i=ps" alt="Photoshop" title="Photoshop" width="48" height="48"/>
-<img src="https://skillicons.dev/icons?i=ai" alt="Illustrator" title="Illustrator" width="48" height="48"/>
-<img src="https://skillicons.dev/icons?i=pr" alt="Premiere Pro" title="Premiere Pro" width="48" height="48"/>
-<img src="https://skillicons.dev/icons?i=ae" alt="After Effects" title="After Effects" width="48" height="48"/>
 
 </div>
 
@@ -54,7 +50,7 @@ Projeto em Python, em desenvolvimento, sobre segurança de redes sem fio e IoT. 
 * **Qualidade:** testes automatizados com unittest e mocks, pytest, testes manuais por cenários
 * **Ferramentas e dados:** Git & GitHub, documentação de projetos, fundamentos de banco de dados
 * **Design e vídeo:** Figma, Photoshop, Illustrator, Premiere Pro, After Effects
-* **Estudando agora:** RPA com UiPath (RPA Developer Foundation) e Scrum, ambos em andamento
+* **Em andamento:** RPA com UiPath (RPA Developer Foundation) e Scrum
 
 ## Sobre Mim
 
