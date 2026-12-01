@@ -3,12 +3,28 @@
 <h2>Oi, eu sou a Rafaela</h2>
 
 <p>
-  Automação com IA | n8n | Python | FastAPI
+  <strong>Automação com IA | Backend Python | QA e Testes</strong>
+</p>
+
+<p>
+  n8n · Python · FastAPI · APIs REST · Testes automatizados
+</p>
+
+<p>
+  Em busca de oportunidades em automação com IA, backend e QA.
 </p>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=9B2242&center=true&vCenter=true&width=600&lines=Construindo+agentes+de+IA+com+n8n;Criando+APIs+em+Python+com+FastAPI;Testando+e+depurando+automa%C3%A7%C3%B5es" alt="Construindo agentes de IA com n8n, criando APIs em Python com FastAPI, testando e depurando automações" />
 
 </div>
+
+## Sobre Mim
+
+**Desenvolvedora de automações e agentes de IA** e estudante de **Backend e QA**.
+
+Estudante no **Instituto Federal do Rio Grande do Sul (IFRS)**, na **Data Science Academy** e na **UiPath Academy (RPA)**.
+
+Formada em **UI/UX Design**, somo à experiência em design e audiovisual o foco no usuário e a boa comunicação.
 
 ## Projetos em Destaque
 
@@ -26,7 +42,7 @@ Tem seis ferramentas e memória por sessão. O README conta o que deu errado (fu
 
 ### [NEXUS IoT](https://github.com/rafaelalsilveira/nexus-iot)
 
-Projeto em Python, em desenvolvimento, sobre segurança de redes sem fio e IoT. Já faz descoberta de dispositivos Bluetooth Low Energy, inspeção GATT e simulações offline.
+Projeto em Python, em desenvolvimento, sobre segurança de redes sem fio e IoT. Já faz descoberta de dispositivos Bluetooth Low Energy com Bleak, inspeção GATT e simulações offline, com testes em pytest.
 
 ## Tecnologias
 
@@ -44,21 +60,12 @@ Projeto em Python, em desenvolvimento, sobre segurança de redes sem fio e IoT. 
 
 ## Habilidades Atuais e Áreas de Atuação
 
-* **Automação e agentes de IA:** n8n, agentes com ferramentas e memória, engenharia de prompt, depuração de workflows, novas tentativas em caso de falha
-* **Backend:** Python, APIs REST com FastAPI, validação de uploads, extração de texto de PDF (pypdf)
-* **Integrações:** LLMs via API (Groq, OpenRouter), transcrição de voz (Whisper), Google Calendar e Sheets, JSON
-* **Qualidade:** testes automatizados com unittest e mocks, pytest, testes manuais por cenários
+* **Automação e agentes de IA:** n8n, agentes com ferramentas e memória, engenharia de prompt, LLMs via API (Groq, OpenRouter), transcrição de voz (Whisper), Google Calendar e Sheets
+* **Backend:** Python, APIs REST com FastAPI, JSON, validação de uploads, extração de texto de PDF (pypdf)
+* **QA e testes:** testes automatizados com unittest, pytest e mocks, testes manuais por cenários, depuração de workflows, novas tentativas em caso de falha
 * **Ferramentas e dados:** Git & GitHub, documentação de projetos, fundamentos de banco de dados
+* **Em andamento:** RPA com UiPath e Scrum
 * **Design e vídeo:** Figma, Photoshop, Illustrator, Premiere Pro, After Effects
-* **Em andamento:** RPA com UiPath (RPA Developer Foundation) e Scrum
-
-## Sobre Mim
-
-Construo automações e agentes de IA com n8n, Python e FastAPI.
-
-Venho de mais de 3 anos em design gráfico, social media e produção audiovisual (Brasil e Portugal). Isso me deixou com foco no usuário e cuidado com comunicação, e eu uso isso ao escrever prompts e desenhar fluxos.
-
-Tenho interesse na interseção entre criatividade, tecnologia e soluções práticas, e sigo aprimorando minhas habilidades técnicas.
 
 ## Me Encontre Online
 
@@ -73,3 +80,9 @@ Tenho interesse na interseção entre criatividade, tecnologia e soluções prá
 </a>
 
 </div>
+
+---
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rafaelalsilveira&hide_border=true&background=0D1117&stroke=30363D&ring=9B2242&fire=E0567A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E0567A&sideLabels=C9D1D9&dates=8B949E" alt="Estatísticas de contribuições no GitHub" />
+</p>
