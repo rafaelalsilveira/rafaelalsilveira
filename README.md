@@ -10,10 +10,6 @@
   n8n · Python · FastAPI · APIs REST · Testes automatizados
 </p>
 
-<p>
-  Em busca de oportunidades em automação com IA, backend e QA.
-</p>
-
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=9B2242&center=true&vCenter=true&width=600&lines=Construindo+agentes+de+IA+com+n8n;Criando+APIs+em+Python+com+FastAPI;Testando+e+depurando+automa%C3%A7%C3%B5es" alt="Construindo agentes de IA com n8n, criando APIs em Python com FastAPI, testando e depurando automações" />
 
 </div>
