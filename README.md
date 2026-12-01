@@ -84,5 +84,5 @@ Projeto em Python, em desenvolvimento, sobre segurança de redes sem fio e IoT. 
 ---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rafaelalsilveira&hide_border=true&background=0D1117&stroke=30363D&ring=9B2242&fire=E0567A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E0567A&sideLabels=C9D1D9&dates=8B949E" alt="Estatísticas de contribuições no GitHub" />
+  <img src="https://streak-stats.demolab.com/?user=rafaelalsilveira&hide_border=true&background=0D1117&stroke=5C1A2E&ring=9B2242&fire=F2B134&currStreakNum=FFFFFF&currStreakLabel=F2B134&sideNums=E0567A&sideLabels=F4E1C1&dates=A89984" alt="Estatísticas de contribuições no GitHub" />
 </p>
